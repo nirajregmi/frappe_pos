@@ -1,0 +1,23 @@
+{
+ "add_total_row": 1,
+ "columns": [],
+ "creation": "2026-06-09 10:00:00.000000",
+ "disabled": 0,
+ "doctype": "Report",
+ "filters": [],
+ "is_standard": "Yes",
+ "modified": "2026-06-09 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "POS",
+ "name": "POS Sales Summary",
+ "owner": "Administrator",
+ "ref_doctype": "POS Quick Sale",
+ "report_name": "POS Sales Summary",
+ "report_type": "Script Report",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "Stock Manager"},
+  {"role": "POS Manager"},
+  {"role": "POS Admin"}
+ ]
+}

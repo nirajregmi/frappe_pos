@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "creation": "2026-06-09 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "default_warehouse",
+  "default_item_group",
+  "column_break_1",
+  "default_currency",
+  "auto_submit_sales",
+  "section_break_alerts",
+  "enable_stock_alerts",
+  "alert_check_frequency"
+ ],
+ "fields": [
+  {
+   "fieldname": "default_warehouse",
+   "fieldtype": "Link",
+   "label": "Default Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "default_item_group",
+   "fieldtype": "Link",
+   "label": "Default Item Group",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Link",
+   "label": "Default Currency",
+   "options": "Currency",
+   "default": "EUR"
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_submit_sales",
+   "fieldtype": "Check",
+   "label": "Auto Submit Sales"
+  },
+  {
+   "fieldname": "section_break_alerts",
+   "fieldtype": "Section Break",
+   "label": "Stock Alerts"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_stock_alerts",
+   "fieldtype": "Check",
+   "label": "Enable Stock Alerts"
+  },
+  {
+   "fieldname": "alert_check_frequency",
+   "fieldtype": "Select",
+   "label": "Alert Check Frequency",
+   "options": "Hourly\nDaily",
+   "default": "Daily"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-06-09 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "POS",
+ "name": "POS Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

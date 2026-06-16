@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2026-06-09 10:00:00.000000",
+ "doctype": "Page",
+ "icon": "shopping-cart",
+ "modified": "2026-06-09 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "POS",
+ "name": "pos-terminal",
+ "owner": "Administrator",
+ "page_name": "pos-terminal",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "Stock Manager"},
+  {"role": "Stock User"},
+  {"role": "POS Employee"},
+  {"role": "POS Manager"},
+  {"role": "POS Admin"}
+ ],
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "POS Terminal"
+}

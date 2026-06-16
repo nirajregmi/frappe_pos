@@ -1,0 +1,190 @@
+{
+    "actions": [],
+    "autoname": "format:POS-SALE-{YYYY}-{#####}",
+    "creation": "2026-06-09 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "section_details",
+        "posting_date",
+        "posting_time",
+        "warehouse",
+        "column_break_details",
+        "company",
+        "sold_by",
+        "sold_by_name",
+        "section_items",
+        "items",
+        "section_totals",
+        "total_qty",
+        "column_break_totals",
+        "grand_total",
+        "section_stock",
+        "stock_entry",
+        "amended_from"
+    ],
+    "fields": [
+        {
+            "fieldname": "section_details",
+            "fieldtype": "Section Break",
+            "label": "Sale Details"
+        },
+        {
+            "default": "Today",
+            "fieldname": "posting_date",
+            "fieldtype": "Date",
+            "in_list_view": 1,
+            "label": "Date",
+            "reqd": 1
+        },
+        {
+            "fieldname": "posting_time",
+            "fieldtype": "Time",
+            "label": "Time",
+            "default": "Now"
+        },
+        {
+            "fieldname": "warehouse",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "in_standard_filter": 1,
+            "label": "Location (Warehouse)",
+            "options": "Warehouse",
+            "reqd": 1
+        },
+        {
+            "fieldname": "column_break_details",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "company",
+            "fieldtype": "Link",
+            "label": "Company",
+            "options": "Company",
+            "reqd": 1
+        },
+        {
+            "default": "__user",
+            "fieldname": "sold_by",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "Sold By",
+            "options": "User",
+            "reqd": 1
+        },
+        {
+            "fetch_from": "sold_by.full_name",
+            "fieldname": "sold_by_name",
+            "fieldtype": "Data",
+            "label": "Sold By Name",
+            "read_only": 1
+        },
+        {
+            "fieldname": "section_items",
+            "fieldtype": "Section Break",
+            "label": "Items"
+        },
+        {
+            "fieldname": "items",
+            "fieldtype": "Table",
+            "label": "Items",
+            "options": "POS Quick Sale Item",
+            "reqd": 1
+        },
+        {
+            "fieldname": "section_totals",
+            "fieldtype": "Section Break",
+            "label": "Totals"
+        },
+        {
+            "fieldname": "total_qty",
+            "fieldtype": "Float",
+            "label": "Total Qty",
+            "read_only": 1
+        },
+        {
+            "fieldname": "column_break_totals",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "grand_total",
+            "fieldtype": "Currency",
+            "in_list_view": 1,
+            "label": "Grand Total",
+            "read_only": 1
+        },
+        {
+            "fieldname": "section_stock",
+            "fieldtype": "Section Break",
+            "label": "Stock Reference",
+            "collapsible": 1
+        },
+        {
+            "fieldname": "stock_entry",
+            "fieldtype": "Link",
+            "label": "Stock Entry",
+            "options": "Stock Entry",
+            "read_only": 1
+        },
+        {
+            "fieldname": "amended_from",
+            "fieldtype": "Link",
+            "label": "Amended From",
+            "no_copy": 1,
+            "options": "POS Quick Sale",
+            "print_hide": 1,
+            "read_only": 1
+        }
+    ],
+    "is_submittable": 1,
+    "modified": "2026-06-09 10:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "POS",
+    "name": "POS Quick Sale",
+    "naming_rule": "Expression",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "amend": 1,
+            "cancel": 1,
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "submit": 1,
+            "write": 1
+        },
+        {
+            "amend": 1,
+            "cancel": 1,
+            "create": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "Stock Manager",
+            "share": 1,
+            "submit": 1,
+            "write": 1
+        },
+        {
+            "create": 1,
+            "email": 1,
+            "print": 1,
+            "read": 1,
+            "role": "Stock User",
+            "submit": 1,
+            "write": 1
+        }
+    ],
+    "sort_field": "creation",
+    "sort_order": "DESC",
+    "states": [],
+    "track_changes": 1
+}
